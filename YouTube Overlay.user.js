@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube Overlay
 // @namespace    yt-overlay
-// @version      1.7.6
+// @version      1.7.7
 // @updateURL    https://github.com/robertl87/userscripts/raw/refs/heads/main/YouTube%20Overlay.user.js
 // @downloadURL  https://github.com/robertl87/userscripts/raw/refs/heads/main/YouTube%20Overlay.user.js
 // @description  MTV-style overlay for YouTube with a continuous ticker and logo images.
@@ -88,6 +88,14 @@
       huisdieren: {
         logoUrl: "https://robertlindeboom.nl/werk/Topi/Topi-Hondje.png",
         nowPlayingImgUrl: "https://robertlindeboom.nl/werk/Topi/Topi-Katdoos.png",
+      },
+	  kerst: {
+        logoUrl: "https://robertlindeboom.nl/werk/Topi/Topi-kerstboom.png",
+        nowPlayingImgUrl: "https://robertlindeboom.nl/werk/Topi/Topi-Kerstman.png",
+      },
+	  kerst2: {
+        logoUrl: "https://robertlindeboom.nl/werk/Topi/Topi-rendier.png",
+        nowPlayingImgUrl: "https://robertlindeboom.nl/werk/Topi/Topi-cadeaus.png",
       },
       noimages: {
         logoUrl: "",
